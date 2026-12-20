@@ -24,7 +24,7 @@ The UMDF filter matches the Bluetooth A1644 keyboard interface. It rewrites navi
 
 Requirements include Windows 11 x64, Visual Studio C++ build tools, the Windows SDK and WDK. See scripts for the build commands. A driver package must be signed and trusted by Windows before installation. Local development signing changes certificate trust and requires administrator rights. Secure Boot and memory integrity should remain enabled. Driver acceptance depends on system policy.
 
-This repository contains source only. Build and sign a package for your own machine. Keep the package and its signing record to remove the driver and certificate when finished. A production release requires appropriate Microsoft driver signing.
+A prebuilt development package is available below. You can also build and sign a package for your own machine. Keep the package and its signing record to remove the driver and certificate when finished. A production release requires appropriate Microsoft driver signing.
 
 ## Scope
 
@@ -43,3 +43,4 @@ Developed against a Bluetooth A1644 on Windows 11. Other keyboard models and USB
 Extract the ZIP and run Install.cmd as an administrator when prompted. Keep the extracted folder for Uninstall.cmd. See the included Chinese instructions.
 
 The package uses a development self-signed certificate. Installation adds its public certificate to the local machine Root and TrustedPublisher stores, which changes system trust. Only install if you trust the maintainer. The driver may be blocked by Windows security policy. Keep Secure Boot and memory integrity enabled. The package has been tested on the development PC only.
+
