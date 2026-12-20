@@ -1,0 +1,15 @@
+*.exe
+*.dll
+*.sys
+*.cat
+*.pfx
+*.p12
+*.cer
+*.key
+*.obj
+*.lib
+*.exp
+*.log
+*.zip
+out/
+.vs/
