@@ -35,3 +35,11 @@ Developed against a Bluetooth A1644 on Windows 11. Other keyboard models and USB
 - [Microsoft Windows driver samples](https://github.com/microsoft/Windows-driver-samples)
 - [Microsoft UMDF documentation](https://learn.microsoft.com/windows-hardware/drivers/wdf/overview-of-the-umdf)
 - [WinAppleKey](https://github.com/samartzidis/WinAppleKey) and [A1644 Windows Driver](https://github.com/rkamiya/a1644-windows-driver) for related keyboard functionality.
+
+## Download
+
+[Download the Windows 11 x64 Bluetooth installer (v0.1.0)](downloads/A1644-Windows-v0.1.0.zip)
+
+Extract the ZIP and run Install.cmd as an administrator when prompted. Keep the extracted folder for Uninstall.cmd. See the included Chinese instructions.
+
+The package uses a development self-signed certificate. Installation adds its public certificate to the local machine Root and TrustedPublisher stores, which changes system trust. Only install if you trust the maintainer. The driver may be blocked by Windows security policy. Keep Secure Boot and memory integrity enabled. The package has been tested on the development PC only.
